@@ -8,7 +8,6 @@ model = LiteLLMModel(
 
 agent = CodeAgent(tools=[DuckDuckGoSearchTool()], model=model)
 
-# agent.run("Search for the best blues musics of all time")
 
 try:
     result = agent.run("Search for the best blues musics of all time")
