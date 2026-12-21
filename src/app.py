@@ -1,5 +1,4 @@
 from smolagents import CodeAgent, DuckDuckGoSearchTool, LiteLLMModel
-from src.error import RequestError
 
 model = LiteLLMModel(
     model_id="ollama_chat/qwen2.5:1.5b",
