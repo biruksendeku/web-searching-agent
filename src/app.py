@@ -1,8 +1,9 @@
-from smolagents import CodeAgent, DuckDuckGoSearchTool, LiteLLMModel
+from smolagents import CodeAgent, LiteLLMModel
+from tools import web_searching_tool
 
 model = LiteLLMModel(
     model_id="ollama_chat/qwen2.5:1.5b",
     api_base="http://localhost:11434",
 )
 
-agent = CodeAgent(tools=[DuckDuckGoSearchTool()], model=model)
+agent = CodeAgent(tools=[web_searching_tool], model=model)
