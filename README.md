@@ -74,3 +74,7 @@ The agent runs the search query `"Search for the best John O'Leary's blues music
 - If the `.env` values are missing or invalid, copy `.env.example` to `.env` and update it as needed.
 - If a package import fails, ensure the virtual environment is activated and reinstall the dependencies.
 - If DuckDuckGo search fails, check your internet connection or try again when the search service is available.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
