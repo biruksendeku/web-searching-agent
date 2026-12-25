@@ -1,7 +1,12 @@
-from smolagents import DuckDuckGoSearchTool, VisitWebpageTool
+from smolagents import DuckDuckGoSearchTool, VisitWebpageTool, FinalAnswerTool, PythonInterpreterTool
 
 web_searching_tool = DuckDuckGoSearchTool()
 web_retrieval_tool = VisitWebpageTool()
+final_answer_tool = FinalAnswerTool()
+python_tool = PythonInterpreterTool(
+    authorized_imports=["math", "statistics", "json", "re"],
+    timeout_seconds=10,
+)
 
 # here's what "web_retrieval_tool" could look like in JavaScript
 # const response = await fetch("http://example.com");
