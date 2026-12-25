@@ -4,7 +4,13 @@ from dotenv import load_dotenv
 load_dotenv()
 
 from smolagents import CodeAgent, LiteLLMModel
-from tools import web_searching_tool, web_retrieval_tool, final_answer_tool, python_tool
+from tools.builtin import (
+    web_searching_tool,
+    web_retrieval_tool,
+    final_answer_tool,
+    python_tool,
+)
+from tools.custom import summarize_text
 
 MODEL_ID = os.environ["MODEL_ID"]
 API_BASE = os.environ["API_BASE"]
@@ -15,6 +21,12 @@ model = LiteLLMModel(
 )
 
 agent = CodeAgent(
-    tools=[web_searching_tool, web_retrieval_tool, final_answer_tool, python_tool],
+    tools=[
+        web_searching_tool,
+        web_retrieval_tool,
+        final_answer_tool,
+        python_tool,
+        summarize_text,
+    ],
     model=model,
 )

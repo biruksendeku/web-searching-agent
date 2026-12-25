@@ -1,4 +1,9 @@
-from smolagents import DuckDuckGoSearchTool, VisitWebpageTool, FinalAnswerTool, PythonInterpreterTool
+from smolagents import (
+    DuckDuckGoSearchTool,
+    VisitWebpageTool,
+    FinalAnswerTool,
+    PythonInterpreterTool,
+)
 
 web_searching_tool = DuckDuckGoSearchTool()
 web_retrieval_tool = VisitWebpageTool()
