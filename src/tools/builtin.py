@@ -3,6 +3,7 @@ from smolagents import (
     VisitWebpageTool,
     FinalAnswerTool,
     PythonInterpreterTool,
+    UserInputTool,
 )
 
 web_searching_tool = DuckDuckGoSearchTool()
@@ -12,6 +13,7 @@ python_tool = PythonInterpreterTool(
     authorized_imports=["math", "statistics", "json", "re"],
     timeout_seconds=10,
 )
+user_input_tool = UserInputTool()
 
 # here's what "web_retrieval_tool" could look like in JavaScript
 # const response = await fetch("http://example.com");

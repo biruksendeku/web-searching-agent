@@ -9,6 +9,7 @@ from tools.builtin import (
     web_retrieval_tool,
     final_answer_tool,
     python_tool,
+    user_input_tool,
 )
 from tools.custom import summarize_text
 
@@ -27,6 +28,7 @@ agent = CodeAgent(
         final_answer_tool,
         python_tool,
         summarize_text,
+        user_input_tool,
     ],
     model=model,
 )
