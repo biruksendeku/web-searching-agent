@@ -7,10 +7,11 @@ from smolagents import CodeAgent, LiteLLMModel
 from tools import web_searching_tool, web_retrieval_tool
 
 MODEL_ID = os.environ["MODEL_ID"]
+API_BASE = os.environ["API_BASE"]
 
 model = LiteLLMModel(
     model_id=MODEL_ID,
-    api_base="http://localhost:11434",
+    api_base=API_BASE,
 )
 
 agent = CodeAgent(tools=[web_searching_tool, web_retrieval_tool], model=model)
